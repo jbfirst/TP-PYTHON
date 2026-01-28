@@ -1,0 +1,3 @@
+Informatique : 325000.0
+Comptabilite : 250000.0
+Marketing : 200000.0
